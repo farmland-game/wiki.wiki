@@ -14,7 +14,7 @@
   * [Starter Farmer - 15k LAND and Under]()
   * [Micro Farmer - 15k LAND]()
   * [Family Farmer - 150k LAND]()
-  * [Professional Farmer - 500k and over LAND]()
+  * [Professional Farmer - 500k LAND and over]()
 
 * _**Frequently Asked Questions**_
   * [Can I earn money by playing?]()
