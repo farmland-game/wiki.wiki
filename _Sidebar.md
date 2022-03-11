@@ -10,7 +10,7 @@
   * [Mining]()
   * [Farmland Animals]()
 
-* [_**Guides**_]()
+* [_**Guides**_](https://github.com/farmland-game/wiki/wiki/Farmland-Guides)
   * [Farmland Basic Guide](https://medium.com/@mitchconnermeow/farmland-guide-9c7d95889653)
   * [Farmland Character NFTs Genesis Drop](https://farmland-game.medium.com/farmland-characters-nft-genesis-drop-a895db4cb005)
   * [Updated Strategy Guide](https://medium.com/@Max1me/farmland-strategy-update-6e47eebc5ddf)
