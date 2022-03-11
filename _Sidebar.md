@@ -12,7 +12,7 @@
   * [The Professional Farmer - 500k and over LAND]()
 
 * [_**Expansions**_]()
-  * [Quests]()
+  * [Quests](https://github.com/farmland-game/wiki/wiki/Farmland-Quests---Go-on-an-adventure!)
   * [Mining]()
   * [Farmland Animals]()
 
