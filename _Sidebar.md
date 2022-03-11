@@ -11,10 +11,10 @@
   * [Farmland Animals]()
 
 * [_**Strategies**_]()
-  * [The Starter Farmer - 15k LAND and Under]()
-  * [The Micro Farmer - 15k LAND]()
-  * [The Family Farmer - 150k LAND]()
-  * [The Professional Farmer - 500k and over LAND]()
+  * [Starter Farmer - 15k LAND and Under]()
+  * [Micro Farmer - 15k LAND]()
+  * [Family Farmer - 150k LAND]()
+  * [Professional Farmer - 500k and over LAND]()
 
 * _**Frequently Asked Questions**_
   * [Can I earn money by playing?]()
