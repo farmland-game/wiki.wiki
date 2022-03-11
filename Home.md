@@ -8,8 +8,8 @@ In Farmland you play the role of a farmer who got ahold of someland after an apo
 
 As a player you can allocate [LAND](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN) to grow [CORN](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN), by doing this you can take part in many activities in and around the Farmland game, you are not required to have a farm for many of the activities, simply owning character NFTs and/or some of the CORN token will allow you to do so, having allocated LAND opens all the possibilities for the game.
 
+Any links in this page highlighted are clickable and they will take you to the specific article or section you are looking for.
 
 We would like to invite you all to join our [discord](https://discord.gg/69UqdgTKHQ) server.
 The Farmland team hopes you enjoy the game we have been developing for the past few years.
 There are many more [expansions]() to come, have fun and we will see you on the farmer markets!
-
