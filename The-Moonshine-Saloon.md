@@ -1,0 +1,1 @@
+The [Moonshine Saloon](https://farmland-game.github.io/saloon) was the first feature update implemented after the Farmland Arbitrum launch, it is a page inside the Farmland game that hosts many minigames that use and pay [CORN].
