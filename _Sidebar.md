@@ -1,6 +1,6 @@
 * [_**Farmland**_](Home)
   * [Key Features](https://github.com/farmland-game/wiki/wiki/Farmland's-Key-Features)
-  * [CORN & Land Tokens]()
+  * [CORN & Land Tokens](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN)
   * [NFTs]()
   * [Pools]()
   * [Moonshine Saloon]()
