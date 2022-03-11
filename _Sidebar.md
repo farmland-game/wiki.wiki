@@ -10,6 +10,9 @@
   * [Mining]()
   * [Farmland Animals]()
 
+* [_**Guides**_]()
+  * [Farmland Basic Guide by Mitch](https://medium.com/@mitchconnermeow/farmland-guide-9c7d95889653)
+
 * [_**Strategies**_]()
   * [Starter Farmer - 15k LAND and Under]()
   * [Micro Farmer - 15k LAND]()
