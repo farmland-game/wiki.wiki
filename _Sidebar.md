@@ -11,7 +11,13 @@
   * [Farmland Animals]()
 
 * [_**Guides**_]()
-  * [Farmland Basic Guide by Mitch](https://medium.com/@mitchconnermeow/farmland-guide-9c7d95889653)
+  * [Farmland Basic Guide](https://medium.com/@mitchconnermeow/farmland-guide-9c7d95889653)
+  * [Farmland Character NFTs Genesis Drop](https://farmland-game.medium.com/farmland-characters-nft-genesis-drop-a895db4cb005)
+  * [Updated Strategy Guide](https://medium.com/@Max1me/farmland-strategy-update-6e47eebc5ddf)
+  * [How to Value LAND Guide](https://medium.com/@Max1me/how-to-value-land-token-a58d08f003c0)
+  * [Farmland Low Cost Strategies](https://medium.com/@Max1me/farmland-low-cost-strategies-2455e6289635)
+  * ['Average' Farmer Strategy Guide](https://medium.com/@Max1me/average-farmer-strategy-ac36172d194d)
+  * [Moonshine Saloon Guide](https://farmland-game.medium.com/moonshine-saloon-open-for-fun-cd31ea4c2e61)
 
 * [_**Strategies**_]()
   * [Starter Farmer - 15k LAND and Under]()
