@@ -1,3 +1,5 @@
+![farmland_twit_ban](https://user-images.githubusercontent.com/59352730/157912072-9bfa8d0a-6384-485c-a459-e4eb402c7d65.jpg)
+
 Welcome to the [Farmland](https://farmland-game.github.io/) wiki!
 
 Farmland is a play to earn farming game on the [Arbitrum Layer 2 solution](https://coinmarketcap.com/alexandria/article/what-is-arbitrum) for the [Ethereum network](https://ethereum.org/en/).
