@@ -19,4 +19,4 @@
 * _**Frequently Asked Questions**_
   * [Can I earn money by playing?]()
   * [Why aren't you on Ethereum L1?]()
-  * [Where can I get NFTs?]()
+  * [Where can I get NFTs?](https://github.com/farmland-game/wiki/wiki/Where-can-I-get-NFTs%3F)
