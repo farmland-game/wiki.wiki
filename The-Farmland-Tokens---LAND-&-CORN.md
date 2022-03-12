@@ -1,10 +1,10 @@
 Farmland revolves around two main tokens, LAND and CORN, those are used for most activities in the game, CORN especially has several applications in many features and expansions of Farmland, being considered the main spendable token.
 Any user can enjoy many features of Farmland with our without allocated LAND, some features only use CORN others only require NFTs and so on, but only LAND can generate new CORN.
 
-LAND: Each LAND token represents one square kilometer of farmable land, there are only INSERTTOKENCAP LAND in the world, no more can be minted.
+**LAND**: Each LAND token represents one square kilometer of farmable land, there are only INSERTTOKENCAP LAND in the world, no more can be minted.
 This token is the basis of the Farmland chain of production, without LAND you can't produce CORN, only purchase it from the markets or win it via one of the [Moonshine Saloon](https://farmland-game.github.io/saloon) minigames.
 
-CORN: Each CORN token represents a sack of corn, which is main exchangeable form of currency recognized in the Farmland game.
+**CORN**: Each CORN token represents a sack of corn, which is main exchangeable form of currency recognized in the Farmland game.
 This token is utilized on basically every system, from composting it back into your farm, feeding animals or using it to upgrade items in the game, among many other CORN burning mechanics built-in Farmland.
 Without CORN you are severely limited on what you can do in the game, so it is highly advisable that you are able to generate at least some of the CORN that you will consume while playing the game, no matter what your strategy is.
 
