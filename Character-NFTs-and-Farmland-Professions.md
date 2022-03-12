@@ -7,6 +7,7 @@ Farmland NFTs have a few unique characteristic especially when compared to other
 - Farmland Character NFTs have five basic statistics assigned to them at creation
 - They can have their statistics boosted permanently by spending SLP
 
+
 **Farmland NFT Character Statistics**
 
 a. _Stamina_: 
@@ -18,6 +19,7 @@ c. _Speed_:
 d. _Courage_: 
 
 e. _Intelligence_: 
+
 
 
 **Farmland NFT Character Assignments & Professions**
