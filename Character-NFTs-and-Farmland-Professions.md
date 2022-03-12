@@ -1,6 +1,6 @@
-Character [NFTs](https://en.wikipedia.org/wiki/Non-fungible_token#:~:text=A%20non%2Dfungible%20token%20(NFT,photos%2C%20videos%2C%20and%20audio.) are one of the pivotal points of the [Farmland Game](home), they are [ERC-721 tokens](https://ethereum.org/en/developers/docs/standards/tokens/erc-721/) that can be used for many production-boosting and questing professions both in and out of the [Farmland](home) ecosystem.
+Character [NFTs](https://www.investopedia.com/non-fungible-tokens-nft-5115211) are one of the pivotal points of the [Farmland Game](home), they are [ERC-721 tokens](https://ethereum.org/en/developers/docs/standards/tokens/erc-721/) that can be used for many production-boosting and questing professions both in and out of the [Farmland](home) ecosystem.
 
-Farmland NFTs have a few unique characteristic especially when compared to other [Arbitrum](https://portal.arbitrum.one/) [NFTs](https://en.wikipedia.org/wiki/Non-fungible_token#:~:text=A%20non%2Dfungible%20token%20(NFT,photos%2C%20videos%2C%20and%20audio.), a few of those being:
+Farmland NFTs have a few unique characteristic especially when compared to other [Arbitrum](https://portal.arbitrum.one/) [NFTs](https://www.investopedia.com/non-fungible-tokens-nft-5115211), a few of those being:
 
 - They have a unique artwork and rarity assigned to them directly on the NFT itself
 - Rarity badges are automatically assigned by the Arbitrum network, determining how common or extrardionarily rare that particular NFT is
