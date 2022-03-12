@@ -8,4 +8,4 @@ This token is the basis of the Farmland chain of production, without LAND you ca
 This token is utilized on basically every system, from composting it back into your farm, feeding animals or using it to upgrade items in the game, among many other CORN burning mechanics built-in Farmland.
 Without CORN you are severely limited on what you can do in the game, so it is highly advisable that you are able to generate at least some of the CORN that you will consume while playing the game, no matter what your strategy is.
 
-Both the LAND and CORN tokens can be bought or sold on many liquidity pools](https://arbitrum.sushi.com/swap?&outputCurrency=0x3CD1833Ce959E087D0eF0Cb45ed06BffE60F23Ba) across the Arbitrum network, they have variable price and availability and may drastically change their perceived fiat currency pair pricing over time.
+Both the LAND and CORN tokens [can be bought or sold on many liquidity pools](https://arbitrum.sushi.com/swap?&outputCurrency=0x3CD1833Ce959E087D0eF0Cb45ed06BffE60F23Ba) across the Arbitrum network, they have variable price and availability and may drastically change their perceived fiat currency pair pricing over time.
