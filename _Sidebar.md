@@ -7,6 +7,8 @@
 
 * [_**Expansions**_]()
   * [Quests](https://github.com/farmland-game/wiki/wiki/Farmland-Quests---Go-on-an-adventure!)
+  * [Materials]()
+  * [Items & Crafting]()
   * [Mining]()
   * [Farmland Animals]()
 
