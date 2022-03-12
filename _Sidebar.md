@@ -5,7 +5,7 @@
   * [Pools]()
   * [Moonshine Saloon]()
 
-* [_**Expansions**_]()
+* [_**Expansions**_](https://github.com/farmland-game/wiki/wiki/Farmland-Expansions)
   * [Quests](https://github.com/farmland-game/wiki/wiki/Farmland-Quests---Go-on-an-adventure!)
   * [Materials]()
   * [Items & Crafting]()
