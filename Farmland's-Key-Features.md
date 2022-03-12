@@ -14,4 +14,4 @@ The [CORN token](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens-
 
 [The Moonshine Saloon](https://farmland-game.github.io/saloon): This section contains several minigames built around CORN, currently the Super Draw, Harvest Lotto and Chicken feed minigames are implemented.
 
-There are many more aspected to Farmland and we highly encourage our users to check the [Guides](https://github.com/farmland-game/wiki/wiki/) section of this wiki.
+There are many more aspected to Farmland and we highly encourage our users to check the [Guides](https://github.com/farmland-game/wiki/wiki/Farmland-Guides) section of this wiki.
