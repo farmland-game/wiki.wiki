@@ -1,0 +1,3 @@
+At or above 500k (500,000) LAND we have the professional farmer, those will be few and far between, and mainly focus on pure CORN growth. These will be the players moving the CORN markets the most, a strategy to keep them taking part in the CORN liquidity pool should be devised.
+
+Main Viable Strategy: Get 10x bonus from maturity + NFT assignments, ignore the CORN composting boost completely and focus on getting more land to achieve the biggest farm possible. It would take too much CORN composting to make any noticeable difference on a farm this size, so it is not advisable.
