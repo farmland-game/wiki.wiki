@@ -10,9 +10,13 @@ Farmland NFTs have a few unique characteristic especially when compared to other
 **Farmland NFT Character Statistics**
 
 a. _Stamina_: 
+
 b. _Strength_: 
+
 c. _Speed_: 
+
 d. _Courage_: 
+
 e. _Intelligence_: 
 
 
