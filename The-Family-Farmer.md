@@ -1,0 +1,3 @@
+Between 50k (50,000) and 150k (150,000) LAND the family farmer’s focus is to gather farmhand NFTs and increase their compost boost at least partially, this type of farmer can already make a pretty decent income of CORN.
+
+Main Viable Strategy: Focus on getting a base 10x bonus from maturity + NFT assignments, compost some CORN as the farm grows in size and it is also advisable to increase the composting boost over time, be it from composting part or the total amount of CORN produced or buying CORN from the markets.
