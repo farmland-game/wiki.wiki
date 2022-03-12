@@ -20,10 +20,9 @@
   * [#7 Moonshine Saloon Guide](https://farmland-game.medium.com/moonshine-saloon-open-for-fun-cd31ea4c2e61)
 
 * [_**Strategies**_]()
-  * [Starter Farmer - 15k LAND and Under]()
-  * [Micro Farmer - 15k LAND]()
-  * [Family Farmer - 150k LAND]()
-  * [Professional Farmer - 500k LAND and over]()
+  * [Micro Farmer - 15k LAND and under](https://github.com/farmland-game/wiki/wiki/The-Micro-Farmer)
+  * [Family Farmer - 50 to 150k LAND](https://github.com/farmland-game/wiki/wiki/The-Family-Farmer)
+  * [Professional Farmer - 500k LAND and over](https://github.com/farmland-game/wiki/wiki/The-Professional-Farmer)
 
 * _**Frequently Asked Questions**_
   * [Can I earn money by playing?]()
