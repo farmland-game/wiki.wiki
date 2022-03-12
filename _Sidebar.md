@@ -21,7 +21,7 @@
   * [#6 'Average' Farmer Strategy Guide](https://medium.com/@Max1me/average-farmer-strategy-ac36172d194d)
   * [#7 Moonshine Saloon Guide](https://farmland-game.medium.com/moonshine-saloon-open-for-fun-cd31ea4c2e61)
 
-* [_**Strategies**_]()
+* _**Strategies**_
   * [Micro Farmer - 15k LAND and under](https://github.com/farmland-game/wiki/wiki/The-Micro-Farmer)
   * [Family Farmer - 50 to 150k LAND](https://github.com/farmland-game/wiki/wiki/The-Family-Farmer)
   * [Professional Farmer - 500k LAND and over](https://github.com/farmland-game/wiki/wiki/The-Professional-Farmer)
