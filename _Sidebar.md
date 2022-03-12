@@ -1,7 +1,7 @@
 * [_**Farmland**_](Home)
   * [Key Features](https://github.com/farmland-game/wiki/wiki/Farmland's-Key-Features)
   * [CORN & Land Tokens](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN)
-  * [NFTs]()
+  * [NFTs](https://github.com/farmland-game/wiki/wiki/Character-NFTs-and-Farmland-Professions)
   * [Pools]()
   * [Moonshine Saloon]()
 
@@ -9,7 +9,7 @@
   * [Quests](https://github.com/farmland-game/wiki/wiki/Farmland-Quests---Go-on-an-adventure!)
   * [Materials]()
   * [Items & Crafting]()
-  * [Mining]()
+  * [Mining](https://github.com/farmland-game/wiki/wiki/Mining)
   * [Farmland Animals]()
 
 * [_**Guides**_](https://github.com/farmland-game/wiki/wiki/Farmland-Guides)
