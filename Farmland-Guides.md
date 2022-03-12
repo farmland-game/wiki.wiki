@@ -2,7 +2,7 @@ In this section of the wiki you can find guides written both by the team and com
 The guides kept here will be updated often, but some may somewhat out of date, therefore we advise our users to join [discord](https://discord.gg/69UqdgTKHQ) and discuss their questions there in real time with the community and the team.
 If you would like to have your guide submitted to this page open a pull request here or let us know on [discord](https://discord.gg/69UqdgTKHQ).
 
-We advise our users to open a new tab when clicking links here or on the sidebar.
+We advise our users to open a new tab when clicking links here or on the sidebar to your right.
 
 #1 [Farmland Guide by Farmer Mitch](https://medium.com/@mitchconnermeow/farmland-guide-9c7d95889653)
 
