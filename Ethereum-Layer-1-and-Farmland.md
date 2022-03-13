@@ -1,0 +1,4 @@
+We started on Ethereum Layer 1, and there is a simple reason why [Farmland](home) is not there anymore, and it quite simply comes down to transaction fees.
+[Arbitrum](https://portal.arbitrum.one/) offers all the structure we need with low fees, that allows our players to spend minimal amounts of ETH to pay for their transactions, and the Core Development Team feels like that is a much better alternative in general.
+
+If you started on Farmland L1 you can easily bridge your tokens to [Arbitrum](https://portal.arbitrum.one/), both [LAND](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN) and [CORN](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN), there are no [NFTs] on Ethereum Layer 1.
