@@ -7,8 +7,9 @@
   * [Pools]()
   * [Moonshine Saloon]()
 
-* _**Getting started**_
-  * [How to start playing Farmland]()
+* [_**Getting started**_]()
+  * [First Steps]()
+  * [Expanding]()
 
 
 * [_**Guides**_](https://github.com/farmland-game/wiki/wiki/Farmland-Guides)
