@@ -1,0 +1,1 @@
+In this section of the wiki you will learn how to maturity and boosts work in [Farmland](home).
