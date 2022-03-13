@@ -7,7 +7,7 @@
   * [Pools]()
   * [Moonshine Saloon]()
 
-* [_**Getting started**_]
+* _**Getting started**_
   * [How to start playing Farmland]()
 
 
