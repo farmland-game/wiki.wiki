@@ -1,7 +1,7 @@
 * [_**Farmland**_](Home)
   * [Key Features](https://github.com/farmland-game/wiki/wiki/Farmland's-Key-Features)
   * [CORN & Land Tokens](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN)
-  * [Farm Maturity & Boosts]()
+  * [Farm Maturity & Boosts](https://github.com/farmland-game/wiki/wiki/Farm-Maturity-and-Boosts)
   * [NFTs](https://github.com/farmland-game/wiki/wiki/Character-NFTs-and-Farmland-Professions)
   * [Farm Production Capabilities]()
   * [Pools]()
