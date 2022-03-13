@@ -7,12 +7,9 @@
   * [Pools]()
   * [Moonshine Saloon]()
 
-* [_**Expansions**_](https://github.com/farmland-game/wiki/wiki/Farmland-Expansions)
-  * [Quests](https://github.com/farmland-game/wiki/wiki/Farmland-Quests---Go-on-an-adventure!)
-  * [Materials]()
-  * [Items & Crafting]()
-  * [Mining](https://github.com/farmland-game/wiki/wiki/Mining)
-  * [Farmland Animals]()
+* [_**Getting started**_]
+  * [How to start playing Farmland]()
+
 
 * [_**Guides**_](https://github.com/farmland-game/wiki/wiki/Farmland-Guides)
   * [#1 Farmland Basic Guide](https://medium.com/@mitchconnermeow/farmland-guide-9c7d95889653)
@@ -22,6 +19,13 @@
   * [#5 Farmland Low Cost Strategies](https://medium.com/@Max1me/farmland-low-cost-strategies-2455e6289635)
   * [#6 'Average' Farmer Strategy Guide](https://medium.com/@Max1me/average-farmer-strategy-ac36172d194d)
   * [#7 Moonshine Saloon Guide](https://farmland-game.medium.com/moonshine-saloon-open-for-fun-cd31ea4c2e61)
+
+* [_**Expansions**_](https://github.com/farmland-game/wiki/wiki/Farmland-Expansions)
+  * [Quests](https://github.com/farmland-game/wiki/wiki/Farmland-Quests---Go-on-an-adventure!)
+  * [Materials]()
+  * [Items & Crafting]()
+  * [Mining](https://github.com/farmland-game/wiki/wiki/Mining)
+  * [Farmland Animals]()
 
 * _**Strategies**_
   * [Micro Farmer - 15k LAND and under](https://github.com/farmland-game/wiki/wiki/The-Micro-Farmer)
