@@ -1,3 +1,5 @@
+![farmland_twit_ban](https://user-images.githubusercontent.com/59352730/157912072-9bfa8d0a-6384-485c-a459-e4eb402c7d65.jpg)
+
 We are glad to hear that you enjoyed the idea of our game, find yourself a bar stool and sit down, there are some things you will want to know.
 
 The first and most important one is that this wiki has the large majority of the information you need to run a very profitable farm, [Farmland](home) may look simple on the surface, but it is a deceptively complicated game if you want to maximize your [CORN](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN) production, so make sure to refer to this [wiki](home) whenever you feel the need and also know that we are always available to discuss ideas, tactics and overall farming strategy on our [discord](https://discord.gg/69UqdgTKHQ), all of our most senior farmers are there and there are always willing to help.
