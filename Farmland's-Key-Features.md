@@ -1,3 +1,5 @@
+![farmland_twit_ban](https://user-images.githubusercontent.com/59352730/157912072-9bfa8d0a-6384-485c-a459-e4eb402c7d65.jpg)
+
 [Farmland](home) is a deceptively complicated game, at first glance one may not realize the sort of complexity and depth built into the game, and this is further broken down on the [Strategies]() page of this wiki, and with that in mind that our players are well acquainted with the key features of this game, those being the following:
 
 The [LAND Token](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN): The token you need to allocate to a Farm to produce [CORN](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN), represents one square kilometer of farmable land complete with water for the crops and farmworkers.
