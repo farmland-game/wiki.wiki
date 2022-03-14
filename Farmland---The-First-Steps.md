@@ -1,3 +1,5 @@
+![farmland_twit_ban](https://user-images.githubusercontent.com/59352730/157912072-9bfa8d0a-6384-485c-a459-e4eb402c7d65.jpg)
+
 Welcome to [Farmland](home)!
 
 In this explanation section of the [Farmland Wiki](home) you will learn how to take the first steps and become a farmer.
