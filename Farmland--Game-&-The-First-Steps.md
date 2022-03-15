@@ -26,3 +26,6 @@ The guide listed above is way more in-depth than what will be listed here and al
 
 6. Any [CORN](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN) composted is unique linked to the address that you composted it in, so plan ahead so you don't have to change addresses.
 
+7. Without a [character NFT](https://github.com/farmland-game/wiki/wiki/Character-NFTs-and-Farmland-Professions) assigned as a [farmer](https://github.com/farmland-game/wiki/wiki/Character-NFTs-and-Farmland-Professions) you will be capped to a maximum farm side of 15,000 [LAND](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN), that limit changes to 150,000 [LAND](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN) even if you have just one [character NFT](https://github.com/farmland-game/wiki/wiki/Character-NFTs-and-Farmland-Professions) assigned as a [farmer](https://github.com/farmland-game/wiki/wiki/Character-NFTs-and-Farmland-Professions).
+
+8. You won't be able to grow your farm above 150,000 [LAND](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN) before the [tractors expansion](https://github.com/farmland-game/wiki/wiki/Farmland-Expansions) is released, although you can always allocate a second farm on a different [Ethereum](https://ethereum.org/en/) address.
