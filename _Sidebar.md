@@ -8,7 +8,7 @@
   * [Moonshine Saloon]()
 
 * [_**Getting started**_](https://github.com/farmland-game/wiki/wiki/Getting-started-on-Farmland)
-  * [First Steps](https://github.com/farmland-game/wiki/wiki/Farmland---The-First-Steps)
+  * [First Steps](https://github.com/farmland-game/wiki/wiki/Farmland--Game-&-The-First-Steps)
   * [Expanding]()
 
 
