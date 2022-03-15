@@ -8,7 +8,7 @@ The first thing you will need is an [Arbitrum compatible Ethereum wallet](https:
 
 After your [metamask](https://metamask.io/) and/or [hardware wallet](https://www.ledger.com/) are setup to connect to the [Arbitrum] network make sure to bridge funds from [Ethereum Layer 1](https://ethereum.org/en/) to [Arbitrum Layer 2](https://portal.arbitrum.one/) that can be done by using any [cryptocurrency bridge](https://www.coindesk.com/learn/what-are-blockchain-bridges-and-how-do-they-work/) that supports [Arbitrum](https://portal.arbitrum.one/) we advise our users to use this one [linked here](https://bridge.evodefi.com/?sn=5&tn=7&st=USDC&tt=USDC). If you are playing using any hardware wallet make sure to route your [Ethereum Layer 1](https://ethereum.org/en/) application via a software wallet like [metamask](https://metamask.io/).
 
-It is good practice to have enough funds to buy as much [LAND](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN) as you can afford (as all crypto do not spend what you can't afford to lose), you may also want to purchase one or more [Character NFTs](https://github.com/farmland-game/wiki/wiki/Character-NFTs-and-Farmland-Professions), they each cost 0.05 ETH to mint. Do not forget to have some ETH spare so you can make transactions, you can check the current transaction fee prices on [Arbitrum](https://portal.arbitrum.one/) [here](https://l2fees.info/).
+It is good practice to have enough funds to buy as much [LAND](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN) as you can afford (as all crypto do not spend what you can't afford to lose), you may also want to purchase one or more [Character NFTs](https://github.com/farmland-game/wiki/wiki/Character-NFTs-and-Farmland-Professions), each one [costs 0.05 ETH to mint](https://farmland-game.github.io/collectibles). Do not forget to have some ETH spare so you can make transactions, you can check the current transaction fee prices on [Arbitrum](https://portal.arbitrum.one/) [here](https://l2fees.info/).
 
 _**We HIGHLY encourage our users to play from a [hardware wallet](https://www.ledger.com/), [Farmland](home) players may make a fair amount of cryptocurrency, so it is by far the safest way to do it**_.
 
@@ -31,3 +31,11 @@ The guide listed above is way more in-depth than what will be listed here and al
 7. Allocating new [NFT Characters](https://github.com/farmland-game/wiki/wiki/Character-NFTs-and-Farmland-Professions) _**WILL**_ reset your [Farm boost](https://github.com/farmland-game/wiki/wiki/Farm-Maturity-and-Boosts), plan accordingly. If you can [mint](https://farmland-game.github.io/collectibles) or [purchase](https://stratosnft.io/collection/0xe16321aAE3a6333033d96fA02785813eA2412334) and subsequently allocate all your [NFTs](https://github.com/farmland-game/wiki/wiki/Character-NFTs-and-Farmland-Professions) in on go that would be highly advised.
 
 8. Any [CORN](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN) composted is unique linked to the address that you composted it in, so plan ahead so you don't have to change addresses.
+
+Those are just some of the tips that we hope help you to be an overall better [Farmland](home) player, more may be added here and on the [guides](https://github.com/farmland-game/wiki/wiki/Farmland-Guides) over time, we _**HIGHLY**_ advise our players to read the guide linked above and all the guides to your right, [Farmland](home) is a complex game and it has a lot of small details built in, spending some time reading before you start will save you money in transactions later on, please take the time to do so.
+
+That being said we hope you enjoy the game and we wish you great times playing [Farmland](home)!
+See you on [discord](https://discord.gg/69UqdgTKHQ)!
+
+
+- Farmer Gabe
