@@ -35,4 +35,5 @@ The guide listed above is way more in-depth than what will be listed here and al
 Those are just some of the tips that we hope help you to be an overall better [Farmland](home) player, more may be added here and on the [guides](https://github.com/farmland-game/wiki/wiki/Farmland-Guides) over time, we _**HIGHLY**_ advise our players to [read the guide linked above](https://medium.com/@mitchconnermeow/farmland-guide-9c7d95889653) and all the guides to your right, [Farmland](home) is a complex game and it has a lot of small details built in, spending some time reading before you start will save you money in transactions later on, please take the time to do so.
 
 That being said we hope you enjoy the game and we wish you great times playing [Farmland](home)!
+
 See you on [discord](https://discord.gg/69UqdgTKHQ)!
