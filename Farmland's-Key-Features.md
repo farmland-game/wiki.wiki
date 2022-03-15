@@ -12,7 +12,8 @@ The [CORN token](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens-
 
 [Farmland's Character NFTs & Collectibles](https://farmland-game.github.io/collectibles): Here you can mint new and find your unassigned NFT characters.
 
-[Pools](https://farmland-game.github.io/pools): In this section of the website you can find the liquidity pools for the game, there is also a breakdown of [annual percentage yield (APY)](https://www.investopedia.com/terms/a/apy.asp), your current active balances in each of the pools and all your earned rewards. _**We are very much grateful to all our users and players who take part in the liquidity pools, Farmland is a better game because of you all, thank you.**_
+[Pools](https://farmland-game.github.io/pools): In this section of the website you can find the liquidity pools for the game, there is also a breakdown of [annual percentage yield (APY)](https://www.investopedia.com/terms/a/apy.asp), your current active balances in each of the pools and all your earned rewards. 
+_**We are very much grateful to all our users and players who take part in the liquidity pools, Farmland is a better game because of you all, thank you.**_
 
 [The Moonshine Saloon](https://farmland-game.github.io/saloon): This section contains several minigames built around [CORN](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN), currently the Super Draw, Harvest Lotto and Chicken feed minigames are implemented.
 
