@@ -4,7 +4,7 @@ Welcome to the [Farmland](https://farmland-game.github.io/) wiki!
 
 Farmland is a play to earn farming game on the [Arbitrum Layer 2 solution](https://coinmarketcap.com/alexandria/article/what-is-arbitrum) for the [Ethereum network](https://ethereum.org/en/).
 
-In Farmland you play the role of a farmer who got ahold of someland after an apocalyptic event takes place, there are very few survivors in the world and you managed to purchase some land to feed the masses, raise animals, send your employees into quests to find new materials and items.
+In Farmland you play the role of a farmer who got ahold of some land after an apocalyptic event takes place, there are very few survivors in the world and you managed to purchase some land to feed the masses, raise animals, send your employees into quests to find new materials and items.
 
 As a player you can allocate [LAND](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN) to grow [CORN](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN), by doing this you can take part in many activities in and around the Farmland game, [character NFTs](https://github.com/farmland-game/wiki/wiki/Character-NFTs-and-Farmland-Professions) can be employed as farmers to boost your [CORN](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN) production but it is not required; you are also not required to have a farm for many of the activities, simply owning [character NFTs](https://github.com/farmland-game/wiki/wiki/Character-NFTs-and-Farmland-Professions) and/or some of the CORN token will allow you to do so, having allocated LAND opens all the possibilities for the game.
 
