@@ -18,4 +18,4 @@ _**We are very much grateful to all our users and players who take part in the l
 
 [The Moonshine Saloon](https://farmland-game.github.io/saloon): This section contains several minigames built around [CORN](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN), currently the Super Draw, Harvest Lotto and Chicken feed minigames are implemented.
 
-There are many more aspected to Farmland and we highly encourage our users to check the [Guides](https://github.com/farmland-game/wiki/wiki/Farmland-Guides) section of this wiki.
+There are many more aspects to Farmland and we highly encourage our users to check the [Guides](https://github.com/farmland-game/wiki/wiki/Farmland-Guides) section of this wiki.
