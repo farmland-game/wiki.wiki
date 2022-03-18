@@ -1,6 +1,7 @@
 [Farmland](home) is composed of many parts that work all at the same time, some players may choose to just allocate [LAND](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN) and forgot about composting, others may focus heavily on composting and adding [NFTs](), still others will just play the markets and ride the waves of fluctuations on the [CORN](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN) liquidity pools, all of them are integral to the game, but some may be more profitable than others, and before our players can start to plan out their prefered route they should first understand the maturity of crops, the boosts that can be provided and the mechanic of composting [CORN](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN) into fertilizer.
 
 _Maturity_
+
 Maturity is the most basic of all [Farmland](home) boosts, it indicates how long your soil had to rest and settle into place, the longer period the better results the player will have.
 This boost ranges from 1x (the basis) to 3x (the maximum) and it will always be achieved after 28 days of uninterrupted [LAND](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN) allocation; if at any moment the player removes [LAND](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN) from the farm this boost will reset back to its base value of 1x.
 Maturity can never go over 3x, it can't be rushed or expedited in any manner, it will always take 28 days to achieve the maximum boost and it will increase by roughly 0.1x each and every day.
@@ -10,6 +11,7 @@ This boost is added to the [farmer character NFT](https://github.com/farmland-ga
 
 
 _The Farmer Profession_
+
 [Character NFTs](https://github.com/farmland-game/wiki/wiki/Character-NFTs-and-Farmland-Professions) can be assigned as farmers, those will heavily increase the maximum amount of [CORN](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN) a farm can produce.
 A maximum boost of 7x can be added by [Character NFTs](https://github.com/farmland-game/wiki/wiki/Character-NFTs-and-Farmland-Professions) to the 3x maximum maturity boost listed above, totaling 10x. This boost follows the same rules as the maturity boost, taking 28 days, alongside with the maturity boost, to reach its maximum achievable number.
 This boost is determined by the amount of [STAMINA](https://github.com/farmland-game/wiki/wiki/Character-NFTs-and-Farmland-Professions) the character has, the more [STAMINA](https://github.com/farmland-game/wiki/wiki/Character-NFTs-and-Farmland-Professions), the faster the [NFT](https://github.com/farmland-game/wiki/wiki/Character-NFTs-and-Farmland-Professions) can plant.
@@ -24,5 +26,6 @@ The second example character would add 1.95x, to a total of 4.95x after 28 days.
 
 
 _Composting_
+
 [CORN](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN) can be composted back into the soil to make it more fertile.
 
