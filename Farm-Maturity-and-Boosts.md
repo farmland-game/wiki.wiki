@@ -3,7 +3,9 @@
 _**Maturity**_
 
 Maturity is the most basic of all [Farmland](home) boosts, it indicates how long your soil had to rest and settle into place, the longer period the better results the player will have.
+
 This boost ranges from 1x (the basis) to 3x (the maximum) and it will always be achieved after 28 days of uninterrupted [LAND](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN) allocation; _**if at any moment the player removes [LAND](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN) from the farm this boost will reset back to its base value of 1x**_.
+
 Maturity can never go over 3x, it can't be rushed or expedited in any manner, it will always take 28 days to achieve the maximum boost and it will increase by roughly 0.1x each and every day.
 
 This boost is added to the [farmer character NFT](https://github.com/farmland-game/wiki/wiki/Character-NFTs-and-Farmland-Professions) total boost.
