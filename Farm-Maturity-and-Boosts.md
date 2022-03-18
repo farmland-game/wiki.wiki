@@ -1,6 +1,6 @@
 [Farmland](home) is composed of many parts that work all at the same time, some players may choose to just allocate [LAND](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN) and forgot about composting, others may focus heavily on composting and adding [NFTs](), still others will just play the markets and ride the waves of fluctuations on the [CORN](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN) liquidity pools, all of them are integral to the game, but some may be more profitable than others, and before our players can start to plan out their prefered route they should first understand the maturity of crops, the boosts that can be provided and the mechanic of composting [CORN](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN) into fertilizer.
 
-_Maturity_
+_*Maturity*_
 
 Maturity is the most basic of all [Farmland](home) boosts, it indicates how long your soil had to rest and settle into place, the longer period the better results the player will have.
 This boost ranges from 1x (the basis) to 3x (the maximum) and it will always be achieved after 28 days of uninterrupted [LAND](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN) allocation; if at any moment the player removes [LAND](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN) from the farm this boost will reset back to its base value of 1x.
