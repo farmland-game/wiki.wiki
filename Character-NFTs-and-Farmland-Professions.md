@@ -11,20 +11,22 @@ Character [NFTs](https://www.investopedia.com/non-fungible-tokens-nft-5115211) a
 **[Farmland](home) NFT Character Statistics**
 
 As stated above upon minting [Farmland](home) NFT Characters are assigned five randomly generated characteristics ranging from 20, the lowest possible stat, to 99, the highest.
-Each Farmland character is completely unique, and with that uniqueness comes the scenario of some characters being especially  well suited for certain jobs, for instance, an NFT with a high Stamina stat makes for a better farmer, while a character with higher speed and intelligence makes for a better adventurer.
-Below you can find a further breakdown of what each statistic does.
+Each Farmland character is completely unique, and with that uniqueness comes the scenario of some characters being especially  well suited for certain jobs, for instance, an NFT with a high Stamina stat makes for a better farmer, while a character with higher speed and intelligence makes for a better adventurer; that being said any character can be assigned to any specific [Farmland](home) profession.
+Below you can find more details of what each statistic does:
 
 - _Stamina (STA)_: The main stat used for farming, each point in STA will increase the _maximum_ [farm boost](https://github.com/farmland-game/wiki/wiki/Farm-Maturity-and-Boosts).
 
 You can read more about how STA impacts production on our [farm boost](https://github.com/farmland-game/wiki/wiki/Farm-Maturity-and-Boosts) section of this wiki.
 
-- _Strength (STR)_: 
+Stamina also determines on how long a quest the character can go on, the higher the stat the longer the quest may be.
 
-- _Speed (SPD)_: 
+- _Strength (STR)_: Strength dictates how much carry weight the character can handle, the higher this stat the bigger the amount of materials and items the NFT can collect per quest.
 
-- _Courage (CRG)_: 
+- _Speed (SPD)_: Speed determines how fast a character can do quests, it decreases the quest lenght the higher the stat is.
 
-- _Intelligence (INT)_: 
+- _Courage (CRG)_: Courage allows the character to visit more complicated terrains and harder quests with *possibly* better rewards.
+
+- _Intelligence (INT)_: Intelligence helps the character locate rarer items more easily.
 
 Any character has 10 'charges' that can be used in conjunction with 0.1 SLP per charge that will _permanently_ increase that character stat by one up point, those extra points are non-refundable and they will impact all professions and actions that make use of that particular stat.
 
@@ -44,3 +46,7 @@ This feature was added during the [quests](https://github.com/farmland-game/wiki
 _Miners_: Miners are a profession being worked on right now, you will be able to allocate part of your [LAND](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN) as a mine and generate new resources from it.
 
 Miners will be vital for the gathering of gold and other crafting materials.
+
+
+
+More professions may be added to [Farmland](home) with new expansions.
