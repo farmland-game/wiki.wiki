@@ -1,6 +1,8 @@
 Yes!
 
-That is what you wanted to hear right? You can absolutely earn money by playing [Farmland](home).
+That is what you wanted to hear right?
+
+You can absolutely earn money by playing [Farmland](home).
 
 There only a few requirements to do so, you need some [LAND](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN) and to have it allocated to start generating the [CORN token](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN), this token can be sold or traded for other [Farmland](home) items, materials or [NFTs](https://github.com/farmland-game/wiki/wiki/Character-NFTs-and-Farmland-Professions).
 
