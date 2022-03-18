@@ -23,6 +23,7 @@ For further information about strategies for each LAND](https://github.com/farml
 15,000 (15K) allocated LAND, the maximum possible number without a [farmer NFT](https://github.com/farmland-game/wiki/wiki/Character-NFTs-and-Farmland-Professions)
 
 ![image](https://user-images.githubusercontent.com/59352730/158509170-33f123a7-c73a-4d4f-b62e-f09f63098d24.png)
+
 The strategy guide for [Micro Farmers](https://github.com/farmland-game/wiki/wiki/The-Micro-Farmer) can be found [here](https://github.com/farmland-game/wiki/wiki/The-Micro-Farmer)
 
 50,000 (50K) allocated LAND
@@ -35,6 +36,7 @@ The strategy guide for [Micro Farmers](https://github.com/farmland-game/wiki/wik
 150,000 (150K) allocated LAND, the maximum possible number with a [farmer NFT](https://github.com/farmland-game/wiki/wiki/Character-NFTs-and-Farmland-Professions) assigned, this limit will only go up when the [Tractors expansion](https://github.com/farmland-game/wiki/wiki/Farmland-Expansions) is released, until than it is considered to be the [Farmland](home) hard cap for a single farm
 
 ![image](https://user-images.githubusercontent.com/59352730/158509230-86ca9a82-022c-48a4-98fb-8b8f81802722.png)
+
 The strategy guide for [Family Farmers](https://github.com/farmland-game/wiki/wiki/The-Family-Farmer) can be found [here](https://github.com/farmland-game/wiki/wiki/The-Family-Farmer)
 
 250,000 (250K) allocated LAND
@@ -44,6 +46,7 @@ The strategy guide for [Family Farmers](https://github.com/farmland-game/wiki/wi
 500,000 (500K) allocated LAND
 
 ![image](https://user-images.githubusercontent.com/59352730/158509277-98b7ae35-ce89-43fe-99ab-4aafae883ac3.png)
+
 The strategy guide for [Professional Farmers](https://github.com/farmland-game/wiki/wiki/The-Professional-Farmer) can be found [here](https://github.com/farmland-game/wiki/wiki/The-Professional-Farmer)
 
 1,000,000 (1Mil) allocated LAND
