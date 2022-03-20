@@ -4,8 +4,8 @@
   * [Farm Maturity & Boosts](https://github.com/farmland-game/wiki/wiki/Farm-Maturity-and-Boosts)
   * [NFTs](https://github.com/farmland-game/wiki/wiki/Character-NFTs-and-Farmland-Professions)
   * [Farm Production Capabilities](https://github.com/farmland-game/wiki/wiki/Farm-Production-Limits)
-  * [Pools]()
-  * [Moonshine Saloon]()
+  * [Pools](https://github.com/farmland-game/wiki/wiki/Farmland-Pools)
+  * [Moonshine Saloon](https://github.com/farmland-game/wiki/wiki/The-Moonshine-Saloon)
 
 * [_**Getting started**_](https://github.com/farmland-game/wiki/wiki/Getting-started-on-Farmland)
   * [First Steps](https://github.com/farmland-game/wiki/wiki/Farmland--Game-&-The-First-Steps)
