@@ -12,9 +12,9 @@ The [CORN token](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens-
 
 [Characters](https://farmland-game.github.io/characters): Here you can mint new and find your unassigned NFT characters, materials and other [NFT](https://github.com/farmland-game/wiki/wiki/Character-NFTs-and-Farmland-Professions) related items may also be found here.
 
-[Quests](https://farmland-game.github.io/quests): The first major [Farmland](home) [expansion](https://github.com/farmland-game/wiki/wiki/Farmland-Expansions).
+[Quests](https://farmland-game.github.io/quests): The first major [Farmland](home) [expansion](https://github.com/farmland-game/wiki/wiki/Farmland-Expansions). It allows [character NFTs](https://github.com/farmland-game/wiki/wiki/Character-NFTs-and-Farmland-Professions) to go on adventures to look for items, materials and perhaps other hidden things.
 
-[Barn](https://farmland-game.github.io/barn):
+[Barn](https://farmland-game.github.io/barn): Cold storage for your materials and items.
 
 [Pools](https://farmland-game.github.io/pools): In this section of the website you can find the liquidity pools for the game, there is also a breakdown of [annual percentage yield (APY)](https://www.investopedia.com/terms/a/apy.asp), your current active balances in each of the pools and all your earned rewards. 
 
