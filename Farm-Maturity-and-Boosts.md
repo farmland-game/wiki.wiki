@@ -31,7 +31,7 @@ The minimum number required of [character NFTs assigned as farmers](https://gith
 
 _**Composting**_
 
-[CORN](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN) can be composted back into the soil to make it more fertile, this boost is the most powerful multiplier of the game since it is not added to the maturity and [NFT](https://github.com/farmland-game/wiki/wiki/Character-NFTs-and-Farmland-Professions) boost, _**[assigned farmer NFTs](https://github.com/farmland-game/wiki/wiki/Character-NFTs-and-Farmland-Professions) add an extra 10% to any composted [CORN](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN)**_.
+[CORN](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN) can be composted back into the soil to make it more fertile, this boost is the most powerful multiplier of the game since it is not added to the maturity and [NFT](https://github.com/farmland-game/wiki/wiki/Character-NFTs-and-Farmland-Professions) boost, _**[assigned farmer NFTs](https://github.com/farmland-game/wiki/wiki/Character-NFTs-and-Farmland-Professions) add an extra 10% to any newly composted [CORN](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN)**_.
 
 As an example let's assume you intend to compost 120 [CORN](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN), without a character [NFT](https://github.com/farmland-game/wiki/wiki/Character-NFTs-and-Farmland-Professions) that boost is going to be exactly 120 [CORN](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN) added to your _Corn composted_ section of your [farm](https://farmland-game.github.io/farm).
 
