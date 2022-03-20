@@ -13,7 +13,7 @@ This is a simple random number generated contract that burns a large portion of 
 The following prize structure is applied to the Lottery minigame:
 - 60% goes to the winner (only one winner per round)
 - 20% burn on each draw
-- 10% roll over to the next lotto’s pot
+- 10% roll over to the next lotto’s prize pot
 - 8% is transferred to the super draw pot
 - 2% goes to the wallet that closes the draw (this is to compensate gas fees)
 
@@ -29,7 +29,7 @@ This minigame is a ‘chicken game’ meaning that the last person to click the 
 The following prize structured is applied to the Chicken Feed minigame:
 - 60% goes to the winner (only one winner per round)
 - 20% burn on each draw
-- 10% roll over to the next lotto’s pot
+- 10% roll over to the next chicken feed prize pot
 - 8% is transferred to the super draw pot
 - 2% goes to the wallet that closes the draw (this is to compensate gas fees)
 
@@ -40,7 +40,7 @@ _**Super Draw**_
 The following prize structure is applied to the Super Draw minigame:
 - 60% goes to the winner (only one winner per round)
 - 20% burn on each draw
-- 10% roll over to the next lotto’s pot
+- 10% roll over to the next super draw prize pot
 - 8% is transferred to the super draw pot
 - 2% goes to the wallet that closes the draw (this is to compensate gas fees)
 
