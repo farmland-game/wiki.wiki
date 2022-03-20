@@ -59,7 +59,7 @@ Or the short version:
 
 _((9xGCC)/GNF) x (AL/GAAL) - COMP_
 
-Getting a perfect 10x boost may be a hard task for a larger farm, and _maintaining it will require some maintenance in the form of extra [CORN](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN) composting_.
+Getting a perfect 10x boost may be a hard task for a larger farm, and _maintaining it may require extra [CORN](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN) composting as the global composting boosts go higher_.
 
 
 When all three main bonuses are added up a range of 1x, that being a newly allocated farm without [farmer NFTs](https://github.com/farmland-game/wiki/wiki/Character-NFTs-and-Farmland-Professions) or [CORN](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN) composted, to 100x, a perfect farm with 3x maturity, 7x from [farmer NFTs](https://github.com/farmland-game/wiki/wiki/Character-NFTs-and-Farmland-Professions) and 10x from [CORN](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN) composted.
