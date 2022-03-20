@@ -31,5 +31,22 @@ The minimum number required of [character NFTs assigned as farmers](https://gith
 
 _**Composting**_
 
-[CORN](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN) can be composted back into the soil to make it more fertile.
+[CORN](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN) can be composted back into the soil to make it more fertile, this boost is the most powerful multiplier of the game since it is not added to the maturity and [NFT](https://github.com/farmland-game/wiki/wiki/Character-NFTs-and-Farmland-Professions) boost, the composting boost is multiplied on top of the two base farm boosts, according to the following formula:
 
+(Farm maturity boost (3x after 28 days) + NFTs boost (up to 7x)) x Composting Boost
+
+Or the short version:
+
+(MATBST + NFTBST) x COMPBST
+
+This mean that composting your [CORN](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN) into your allocated [LAND](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN) will add a powerful multiplier to your [CORN](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN) production.
+
+10x CORN composting bonuses formula:
+
+10x Boost = ((9*globalCompostedCorn)/globalNumberOfFarms) x (MyAllocatedLand/GlobalAverageAllocatedLand)) – MyCompostedCorn
+
+Or the short version:
+
+((9xGCC)/GNF) x (AL/GAAL) - COMP
+
+Getting a perfect 10x boost may be a hard task for a larger farm, and maintaining it will require some maintenance in the form of extra [CORN](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN) composting.
