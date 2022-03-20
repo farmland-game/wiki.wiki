@@ -6,11 +6,15 @@ The [LAND Token](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens-
 
 The [CORN token](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN): The main product and currency of the Farmland game, represents a sack of edible corn.
 
-[The Farm](https://farmland-game.github.io/farm): This is your personal farm, where you allocate [LAND](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN), assign [NFTs to work as farmers](https://github.com/farmland-game/wiki/wiki/Character-NFTs-and-Farmland-Professions), compost [CORN](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN) to increase your production and many other actions.
+[Farm](https://farmland-game.github.io/farm): This is your personal farm, where you allocate [LAND](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN), assign [NFTs to work as farmers](https://github.com/farmland-game/wiki/wiki/Character-NFTs-and-Farmland-Professions), compost [CORN](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN) to increase your production and many other actions.
 
-[Wallet](https://farmland-game.github.io/wallet): Here you can find all the tokens and collectibles related to [Farmland](), as well as having the links to buy, sell or mint them.
+[Bank](https://farmland-game.github.io/bank): Here you can find all the tokens and collectibles related to [Farmland](), as well as having the links to buy, sell or mint them.
 
-[Farmland's Character NFTs & Collectibles](https://farmland-game.github.io/collectibles): Here you can mint new and find your unassigned NFT characters.
+[Characters](https://farmland-game.github.io/characters): Here you can mint new and find your unassigned NFT characters, materials and other [NFT](https://github.com/farmland-game/wiki/wiki/Character-NFTs-and-Farmland-Professions) related items may also be found here.
+
+[Quests](https://farmland-game.github.io/quests): The first major [Farmland](home) [expansion](https://github.com/farmland-game/wiki/wiki/Farmland-Expansions).
+
+[Barn](https://farmland-game.github.io/barn):
 
 [Pools](https://farmland-game.github.io/pools): In this section of the website you can find the liquidity pools for the game, there is also a breakdown of [annual percentage yield (APY)](https://www.investopedia.com/terms/a/apy.asp), your current active balances in each of the pools and all your earned rewards. 
 
