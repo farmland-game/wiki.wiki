@@ -17,7 +17,7 @@ The following prize structure is applied to the Lottery minigame:
 - 8% is transferred to the super draw pot
 - 2% goes to the wallet that closes the draw (this is to compensate gas fees)
 
-The player can also hover over the ‘?’ icon to get detailed breakdown information on the live website.
+Any player can also hover over the ‘?’ icon to get detailed breakdown of the current prize prool on the live website.
 
 
 _**Chicken Feed**_
@@ -33,6 +33,8 @@ The following prize structured is applied to the Chicken Feed minigame:
 - 8% is transferred to the super draw pot
 - 2% goes to the wallet that closes the draw (this is to compensate gas fees)
 
+Any player can also hover over the ‘?’ icon to get detailed breakdown of the current prize prool on the live website.
+
 _**Super Draw**_
 
 The following prize structure is applied to the Super Draw minigame:
@@ -41,3 +43,5 @@ The following prize structure is applied to the Super Draw minigame:
 - 10% roll over to the next lotto’s pot
 - 8% is transferred to the super draw pot
 - 2% goes to the wallet that closes the draw (this is to compensate gas fees)
+
+Any player can also hover over the ‘?’ icon to get detailed breakdown of the current prize prool on the live website.
