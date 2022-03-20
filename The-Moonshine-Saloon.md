@@ -5,7 +5,7 @@ No player is required to take part in any [Farmland](home) minigames to be able 
 Currently it includes three minigames: The Harvest Lotto, chicken feed and super draw.
 
 
-_Harvest Lotto_
+_**Harvest Lotto**_
 The Harvest Lotto minigame has been built as a CORN burning mechanic, it adds a single-sided ticket buying platform for a drawing with CORN and the winner gets the majority of the CORN prize pool.
 
 This is a simple random number generated contract that burns a large portion of all CORN delegated to it, and distributes the rest of all proceedings as earnings.
@@ -20,7 +20,7 @@ The following prize structure is applied to the Lottery minigame:
 The player can also hover over the ‘?’ icon to get detailed breakdown information on the live website.
 
 
-_Chicken Feed_
+_**Chicken Feed**_
 
 The Chicken Feed minigame is based around Reddit’s ‘The Button’.
 
@@ -33,7 +33,7 @@ The following prize structured is applied to the Chicken Feed minigame:
 - 8% is transferred to the super draw pot
 - 2% goes to the wallet that closes the draw (this is to compensate gas fees)
 
-_Super Draw_
+_**Super Draw**_
 
 The following prize structure is applied to the Super Draw minigame:
 - 60% goes to the winner (only one winner per round)
