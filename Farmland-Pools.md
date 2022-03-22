@@ -5,7 +5,7 @@ ETH/[LAND](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND
 
 These are the three pools in which you can provide liquidity for and each of those pools will have it's own emission rate for LAND tokens. 
 
-The excted [annual percentage yield(APY)](https://www.investopedia.com/terms/a/apy.asp) for [LAND](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN) rewards can be seen on the page under [APY](https://www.investopedia.com/terms/a/apy.asp). 
+The expected [annual percentage yield(APY)](https://www.investopedia.com/terms/a/apy.asp) for [LAND](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN) rewards can be seen on the page under [APY](https://www.investopedia.com/terms/a/apy.asp). 
 
 Typically, the highest rewarding pool will be the ETH/[CORN](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN) pool.
 
