@@ -1,2 +1,2 @@
-The quests update was the first fully fledged expansion implemented by the Farmland Core Development Team after the Arbitrum Launch.
+The Quests update was the first large content expansion implemented by the [Farmland](home) Core Development Team after the [Arbitrum](https://portal.arbitrum.one/) Launch.
 
