@@ -10,8 +10,8 @@ That being said for this guide we are going to start explaining about [LAND](htt
 
 You will learn how to allocate [LAND](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN) on the [First Steps](https://github.com/farmland-game/wiki/wiki/Farmland---The-First-Steps) section of this [wiki](home), that being done it will start producing [CORN](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN), which is the produce [token](https://www.investopedia.com/news/what-erc20-and-what-does-it-mean-ethereum/#:~:text=In%20the%20Ethereum%20system%2C%20tokens,use%20of%20the%20Ethereum%20blockchain.) of [Farmland](home) and also happens to be its main currency and means of exchange in general.
 
-[Character NFTs](https://github.com/farmland-game/wiki/wiki/Character-NFTs-and-Farmland-Professions) may also be employed as [farmers](https://github.com/farmland-game/wiki/wiki/Character-NFTs-and-Farmland-Professions) on your land, increasing the [production capability](https://github.com/farmland-game/wiki/wiki/Character-NFTs-and-Farmland-Professions) and overall yield of your farm, it is not required, but highly advised for a player that wants to go professional.
+[Character NFTs](https://github.com/farmland-game/wiki/wiki/Character-NFTs-and-Farmland-Professions) may also be employed as [farmers](https://github.com/farmland-game/wiki/wiki/Character-NFTs-and-Farmland-Professions) on your land, increasing the [production capability](https://github.com/farmland-game/wiki/wiki/Farm-Production-Limits) and overall [yield of your farm](https://github.com/farmland-game/wiki/wiki/Farm-Production-Limits), it is not required, but highly advised for a player that wants to go professional.
 
-We ask that you now head to the [First Steps](https://github.com/farmland-game/wiki/wiki/Farmland---The-First-Steps) section of this document to get started on your farming journey!
+We ask that you now head to the [First Steps](https://github.com/farmland-game/wiki/wiki/Farmland--Game-&-The-First-Steps) section of this document to get started on your farming journey!
 
 Best of luck!
