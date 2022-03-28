@@ -9,7 +9,7 @@
 
 * [_**Getting started**_](https://github.com/farmland-game/wiki/wiki/Getting-started-on-Farmland)
   * [First Steps](https://github.com/farmland-game/wiki/wiki/Farmland--Game-&-The-First-Steps)
-  * [Expanding]()
+  * [Expanding](https://github.com/farmland-game/wiki/wiki/Expanding-your-Farm)
 
 
 * [_**Guides**_](https://github.com/farmland-game/wiki/wiki/Farmland-Guides)
