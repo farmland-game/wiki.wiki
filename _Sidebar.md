@@ -26,7 +26,7 @@
   * [Materials](https://github.com/farmland-game/wiki/wiki/Farmand-Materials)
   * [Items & Crafting](https://github.com/farmland-game/wiki/wiki/Farmland-Items-and-Crafting)
   * [Mining](https://github.com/farmland-game/wiki/wiki/Mining)
-  * [Farmland Animals]()
+  * [Farmland Animals](https://github.com/farmland-game/wiki/wiki/Farmland-Animals)
 
 * _**Strategies**_
   * [Micro Farmer - 15k LAND and under](https://github.com/farmland-game/wiki/wiki/The-Micro-Farmer)
