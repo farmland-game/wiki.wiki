@@ -23,7 +23,7 @@
 
 * [_**Expansions**_](https://github.com/farmland-game/wiki/wiki/Farmland-Expansions)
   * [Quests](https://github.com/farmland-game/wiki/wiki/Farmland-Quests---Go-on-an-adventure!)
-  * [Materials]()
+  * [Materials](https://github.com/farmland-game/wiki/wiki/Farmand-Materials)
   * [Items & Crafting]()
   * [Mining](https://github.com/farmland-game/wiki/wiki/Mining)
   * [Farmland Animals]()
