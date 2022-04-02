@@ -13,7 +13,10 @@ Character [NFTs](https://www.investopedia.com/non-fungible-tokens-nft-5115211) a
 As stated above upon minting [Farmland](home) NFT Characters are assigned five randomly generated characteristics ranging from 20, the lowest possible stat, to 99, the highest.
 Here is a [Farmland](home) character NFT example:
 
-![image](https://user-images.githubusercontent.com/59352730/161357326-eb242f04-9aa0-4221-8c6e-720c37f464df.png)
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/59352730/161357326-eb242f04-9aa0-4221-8c6e-720c37f464df.png">
+</p>
+
 
 Each Farmland character is completely unique, and with that uniqueness comes the scenario of some characters being especially well suited for certain jobs, for instance, a character NFT with a high Stamina stat makes for a better farmer, while a character with higher speed and intelligence makes for a better adventurer; that being said any character can be assigned to any specific [Farmland](home) profession.
 Below you can find more details of what each statistic does:
