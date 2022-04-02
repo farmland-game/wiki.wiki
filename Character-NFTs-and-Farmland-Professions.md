@@ -1,9 +1,9 @@
 Character [NFTs](https://www.investopedia.com/non-fungible-tokens-nft-5115211) are one of the pivotal points of the [Farmland Game](home), they are [ERC-721 tokens](https://ethereum.org/en/developers/docs/standards/tokens/erc-721/) that can be used for many production-boosting and questing professions both in and out of the [Farmland](home) ecosystem.
 
-[Farmland](home) NFTs have a few unique characteristic especially when compared to other [Arbitrum](https://portal.arbitrum.one/) [NFTs](https://www.investopedia.com/non-fungible-tokens-nft-5115211), a few of those being:
+[Farmland](home) NFTs have a few unique characteristics especially when compared to other [Arbitrum](https://portal.arbitrum.one/) [NFTs](https://www.investopedia.com/non-fungible-tokens-nft-5115211), a few of those being:
 
 - They have a unique artwork and rarity assigned to them directly on the NFT itself
-- Rarity badges are automatically assigned by the Arbitrum network, determining how common or extrardionarily rare that particular NFT is
+- Rarity badges are automatically assigned by the Arbitrum network, determining how common or extraordinarily rare that particular NFT is
 - Farmland Character NFTs have five basic statistics assigned to them at creation
 - They can have their statistics boosted permanently by spending SLP
 
@@ -11,7 +11,11 @@ Character [NFTs](https://www.investopedia.com/non-fungible-tokens-nft-5115211) a
 **[Farmland](home) NFT Character Statistics**
 
 As stated above upon minting [Farmland](home) NFT Characters are assigned five randomly generated characteristics ranging from 20, the lowest possible stat, to 99, the highest.
-Each Farmland character is completely unique, and with that uniqueness comes the scenario of some characters being especially  well suited for certain jobs, for instance, an NFT with a high Stamina stat makes for a better farmer, while a character with higher speed and intelligence makes for a better adventurer; that being said any character can be assigned to any specific [Farmland](home) profession.
+Here is a [Farmland](home) character NFT example:
+
+![image](https://user-images.githubusercontent.com/59352730/161357326-eb242f04-9aa0-4221-8c6e-720c37f464df.png)
+
+Each Farmland character is completely unique, and with that uniqueness comes the scenario of some characters being especially well suited for certain jobs, for instance, a character NFT with a high Stamina stat makes for a better farmer, while a character with higher speed and intelligence makes for a better adventurer; that being said any character can be assigned to any specific [Farmland](home) profession.
 Below you can find more details of what each statistic does:
 
 - _Stamina (STA)_: The main stat used for farming, each point in STA will increase the _maximum_ [farm boost](https://github.com/farmland-game/wiki/wiki/Farm-Maturity-and-Boosts).
@@ -20,9 +24,9 @@ You can read more about how STA impacts production on our [farm boost](https://g
 
 Stamina also determines on how long a quest the character can go on, the higher the stat the longer the quest may be.
 
-- _Strength (STR)_: Strength dictates how much carry weight the character can handle, the higher this stat the bigger the amount of materials and items the NFT can collect per quest.
+- _Strength (STR)_: Strength dictates how much carry weight the character can handle, the higher this stat the bigger the number of materials and items the NFT can collect per quest.
 
-- _Speed (SPD)_: Speed determines how fast a character can do quests, it decreases the quest lenght the higher the stat is.
+- _Speed (SPD)_: Speed determines how fast a character can do quests; it decreases the quest length the higher the stat is.
 
 - _Courage (CRG)_: Courage allows the character to visit more complicated terrains and harder quests with *possibly* better rewards.
 
