@@ -19,7 +19,7 @@ There are many more [expansions]() to come, have fun and we will see you on the 
 Welcome to [Farmland](https://farmland-game.github.io/)!
 
 <p align="center">
-  <img width="460" height="300" src="https://farmland-game.github.io/character-logo-f.png">
+  <img src="https://farmland-game.github.io/character-logo-f.png">
 </p>
 
 
