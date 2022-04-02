@@ -17,3 +17,5 @@ The Farmland team hopes you enjoy the game we have been developing for the past 
 There are many more [expansions]() to come, have fun and we will see you on the farmer markets!
 
 Welcome to [Farmland](https://farmland-game.github.io/)!
+
+![image](https://user-images.githubusercontent.com/59352730/161357074-c5f71d98-56f1-4fe9-9263-2e66eb25ea21.png)
