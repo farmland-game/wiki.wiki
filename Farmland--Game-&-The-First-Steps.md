@@ -36,4 +36,4 @@ Those are just some of the tips that we hope help you to be an overall better [F
 
 That being said we hope you enjoy the game and we wish you great times playing [Farmland](home)!
 
-See you on [discord](https://discord.gg/69UqdgTKHQ)!
+Do not forget to join our [discord](https://discord.gg/69UqdgTKHQ)! We often have promotions, airdrops and other [Farmland](home) related information there, it is by far the best place to be if you are a [Farmland](home) player!
