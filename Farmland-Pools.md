@@ -20,3 +20,5 @@ Once your done providing liquidity you can simply claim the rewards you've earne
 There is also a fourth staking option where you can stake CORN in the "Grain Silo" on the pools page. 
 
 The "Grain Silo" is not an actual liquidity pool and so the LAND rewards for this pool are low but this is where you can earn LAND rewards by staking your CORN without any risk of incurring [impermanent loss](https://academy.binance.com/en/articles/impermanent-loss-explained).
+
+We also highly advise our users to read the [#8 How to add Liquidity to Farmland Guide](https://medium.com/@Max1me/how-to-lp-1316c386d3c4).
