@@ -1,12 +1,12 @@
-First of all, welcome to Farmland!
+First of all, welcome to [Farmland](home)!
 
 
-If you are one of the lucky players to be among the first few thousand you may be able to mint an NFT directly on your [Farmland Collectibles page](https://farmland-game.github.io/collectibles).
+If you are one of the lucky players to be among the first few thousand you may be able to mint an NFT directly on your [Farmland Characters page](https://farmland-game.github.io/characters).
 
-Otherwise you will have to purchase it from the secondary markets, there are many places that list our character [NFTs]:
+Otherwise you will have to purchase it from the secondary markets, there are many places that list our character [NFTs](https://github.com/farmland-game/wiki/wiki/Character-NFTs-and-Farmland-Professions):
 
-- 
-- 
-- 
+- [TofuNFT](https://tofunft.com/collection/farmland-characters/items)
+- [Auclantis](https://auclantis.com/)
+- [Out of Orbit](https://outoforbit.art/collection/0xe16321aAE3a6333033d96fA02785813eA2412334?page=)
 
-A good idea is to also join our [discord] if you haven't yet, as NFTs for sale after often posted there.
+A good idea is to also join our [discord](https://discord.gg/69UqdgTKHQ) if you haven't yet, as [character NFTs](https://github.com/farmland-game/wiki/wiki/Character-NFTs-and-Farmland-Professions) for sale after often posted there.
