@@ -17,3 +17,5 @@ We advise our users to open a new tab when clicking links here or on the sidebar
 #6 ['Average Farmer Strategy' Guide by Farmer Maxime](https://medium.com/@Max1me/average-farmer-strategy-ac36172d194d)
 
 #7 [Farmland's Moonshine Saloon Guide](https://farmland-game.medium.com/moonshine-saloon-open-for-fun-cd31ea4c2e61)
+
+#8 [How to add Liquidity to Farmland](https://medium.com/@Max1me/how-to-lp-1316c386d3c4)
