@@ -20,6 +20,7 @@
   * [#5 Farmland Low Cost Strategies](https://medium.com/@Max1me/farmland-low-cost-strategies-2455e6289635)
   * [#6 'Average' Farmer Strategy Guide](https://medium.com/@Max1me/average-farmer-strategy-ac36172d194d)
   * [#7 Moonshine Saloon Guide](https://farmland-game.medium.com/moonshine-saloon-open-for-fun-cd31ea4c2e61)
+  * [#8 How to add Liquidity to Farmland](https://medium.com/@Max1me/how-to-lp-1316c386d3c4)
 
 * [_**Expansions**_](https://github.com/farmland-game/wiki/wiki/Farmland-Expansions)
   * [Quests](https://github.com/farmland-game/wiki/wiki/Farmland-Quests---Go-on-an-adventure!)
