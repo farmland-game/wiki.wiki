@@ -64,9 +64,9 @@ _Farmers_: As the name implies farmer NFTs are assigned to increase the yield of
 
 More about this vital [Farmland](home) profession can be found under the [farm boost](https://github.com/farmland-game/wiki/wiki/Farm-Maturity-and-Boosts) section of this wiki.
 
-_Adventurers_: Adventurers can be sent out in [quests](https://github.com/farmland-game/wiki/wiki/Farmland-Quests---Go-on-an-adventure!) to gather materials, items and possibly new NFTs!
+_Explorers_: Explorers can be sent out in [quests](https://github.com/farmland-game/wiki/wiki/Farmland-Quests---Go-on-an-adventure!) to gather [materials](https://github.com/farmland-game/wiki/wiki/Farmand-Materials), [items](https://github.com/farmland-game/wiki/wiki/Farmland-Items-and-Crafting) and possibly new NFTs!
 
-This feature was added during the [quests](https://github.com/farmland-game/wiki/wiki/Farmland-Quests---Go-on-an-adventure!) [expansion](https://github.com/farmland-game/wiki/wiki/Farmland-Expansions).
+This feature will be added during the [quests](https://github.com/farmland-game/wiki/wiki/Farmland-Quests---Go-on-an-adventure!) [expansion](https://github.com/farmland-game/wiki/wiki/Farmland-Expansions) in the year 2022.
 
 _Miners_: Miners are a profession being worked on right now, you will be able to allocate part of your [LAND](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN) as a mine and generate new resources and materials from your mines.
 
