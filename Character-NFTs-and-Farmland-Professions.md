@@ -43,11 +43,17 @@ Any character has 10 'charges' that can be used in conjunction with 0.1 SLP per 
 There are five rarity ranks: common (no rarity badges), uncommon (one badge), rare (two badges), epic (three badges) and legendary (four or more badges); differently from other games common characters in [Farmland](home) may have better statistics the rarer ones.
 
 There are currently five traits that base stats, or more specifically the character receives that trait if they have a high stat upon generation (statistic has to be at or above 96), those being:
+
 Tank - This trait is only granted to characters with high stamina.
+
 Warrior - This trait is only granted to characters with high strength.
+
 Lightning - This trait is only granted to characters with high speed.
+
 Hero - This trait is only granted to characters with high courage.
+
 Genius - This trait is only granted to characters with high intelligence.
+
 
 Character NFTs can also gain an extra rarity badge if they are amongst the first 100 characters minted, gaining the 'Founder' badge.
 
