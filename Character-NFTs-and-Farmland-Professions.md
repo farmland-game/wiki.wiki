@@ -55,9 +55,7 @@ Hero - This trait is only granted to characters with high courage.
 Genius - This trait is only granted to characters with high intelligence.
 
 
-Character NFTs can also gain an extra rarity badge if they are amongst the first 100 characters minted, gaining the 'Founder' badge.
-
-There are also rare visual traits who grant an extra rarity badge.
+Character NFTs can also gain an extra rarity badge if they are amongst the first 100 characters minted, gaining the 'Founder' badge. There are also rare visual traits who grant an extra rarity badge.
 
 All of those badges are stackable, and players can gain them by spending their character charges and SLP to permanently increase the character's rarity.
 
