@@ -13,7 +13,7 @@ It is good practice to have enough funds to buy as much [LAND](https://github.co
 Upon getting your LAND tokens you will need to click the [Grant planning permission](https://farmland-game.github.io/farm) button that is shown on your [Farm](https://farmland-game.github.io/farm) tab, this will require you to pay one regular transaction fee, this is only done once per address.
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/59352730/164117018-c89f641f-e802-41ba-b1a9-55e3a3d6dc39.png">
+  <img src="https://user-images.githubusercontent.com/59352730/164117460-dd00b312-75c0-41e3-bc7f-f858799bd05d.png">
 </p>
 
 When that step is done you will gain access to two new buttons, 'Allocate Land' and 'Release Land', by clicking ['Allocate Land'](https://farmland-game.github.io/farm) you can start on your farming journey.
