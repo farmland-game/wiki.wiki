@@ -10,6 +10,18 @@ After your [metamask](https://metamask.io/) and/or [hardware wallet](https://www
 
 It is good practice to have enough funds to buy as much [LAND](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN) as you can afford (as all crypto do not spend what you can't afford to lose), you may also want to purchase one or more [Character NFTs](https://github.com/farmland-game/wiki/wiki/Character-NFTs-and-Farmland-Professions), each one [costs 0.05 ETH to mint](https://farmland-game.github.io/collectibles). Do not forget to have some ETH spare so you can make transactions, you can check the current transaction fee prices on [Arbitrum](https://portal.arbitrum.one/) [here](https://l2fees.info/).
 
+Upon getting your LAND tokens you will need to click the [Grant planning permission](https://farmland-game.github.io/farm) button that is shown on your [Farm](https://farmland-game.github.io/farm) tab, this will require you to pay one regular transaction fee, this is only done once per address.
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/59352730/164117018-c89f641f-e802-41ba-b1a9-55e3a3d6dc39.png">
+</p>
+
+When that step is done you will gain access to two new buttons, 'Allocate Land' and 'Release Land', by clicking ['Allocate Land'](https://farmland-game.github.io/farm) you can start on your farming journey.
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/59352730/164117413-a30bd844-e2d3-4851-b367-ef75535aaf41.png">
+</p>
+
 _**We HIGHLY encourage our users to play from a [hardware wallet](https://www.ledger.com/), [Farmland](home) players may make a fair amount of cryptocurrency, so it is by far the safest way to do it**_.
 
 After that step is complete it is a good idea to take the time to read Farmer Mitch's [Farmland Guide](https://medium.com/@mitchconnermeow/farmland-guide-9c7d95889653), either by clicking it [here](https://medium.com/@mitchconnermeow/farmland-guide-9c7d95889653) or on your right under the [Guides](https://github.com/farmland-game/wiki/wiki/Farmland-Guides) section of this [wiki](home). 
