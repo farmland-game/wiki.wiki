@@ -16,4 +16,5 @@ There is a more complex manner explained on the image below:
 </p>
 
 If you need further help transferring your [Character NFTs](https://github.com/farmland-game/wiki/wiki/Character-NFTs-and-Farmland-Professions) please join our [discord](https://discord.gg/69UqdgTKHQ) and we will gladly help you!
+
 Thank you for supporting [Farmland](home)!
