@@ -15,4 +15,5 @@ There is a more complex manner explained on the image below:
   <img src="https://user-images.githubusercontent.com/59352730/164524782-7f5562fa-f5bc-4f10-8ffd-29aee9556234.jpg">
 </p>
 
-If you need further help transfering your [Character NFTs](https://github.com/farmland-game/wiki/wiki/Character-NFTs-and-Farmland-Professions) please join our [discord](https://discord.gg/69UqdgTKHQ) and we will gladly help you!
+If you need further help transferring your [Character NFTs](https://github.com/farmland-game/wiki/wiki/Character-NFTs-and-Farmland-Professions) please join our [discord](https://discord.gg/69UqdgTKHQ) and we will gladly help you!
+Thank you for supporting [Farmland](home)!
