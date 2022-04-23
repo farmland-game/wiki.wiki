@@ -1,3 +1,5 @@
+![farmland_twit_ban](https://user-images.githubusercontent.com/59352730/164933952-0f6e2644-c370-4976-88bc-0371e05b26cc.jpg)
+
 The [Moonshine Saloon](https://farmland-game.github.io/saloon) was the first feature update implemented after the [Farmland](home) [Arbitrum](https://portal.arbitrum.one/) launch, it is a page inside the [Farmland](home) game that hosts many minigames that use and pay [CORN](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN).
 
 No player is required to take part in any [Farmland](home) minigames to be able to enjoy the main game.
