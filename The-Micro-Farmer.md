@@ -1,3 +1,5 @@
+![farmland_twit_ban](https://user-images.githubusercontent.com/59352730/164933952-0f6e2644-c370-4976-88bc-0371e05b26cc.jpg)
+
 This designation will hold the majority of farmers, any farm at or below 15k (15,000) [LAND](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN) will be considered a micro farmer, those will mostly rely on the [CORN](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN) composting boost.
 These farmers will more than likely not focus on [NFTs]() of any kind since their bonuses will derive mostly from CORN composting, this type of farm will have the easiest time achieving the full 10x CORN composting bonus.
 
