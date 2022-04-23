@@ -1,4 +1,4 @@
-![farmland_twit_ban](https://user-images.githubusercontent.com/59352730/157912072-9bfa8d0a-6384-485c-a459-e4eb402c7d65.jpg)
+![farmland_twit_ban](https://user-images.githubusercontent.com/59352730/164933952-0f6e2644-c370-4976-88bc-0371e05b26cc.jpg)
 
 [Farmland](home) is a deceptively complicated game; at first glance one may not realize the sort of complexity and depth built-in. This will be further broken down in more detail on the Strategies section of this wiki to your right; with that in mind that our players are well acquainted with the key features of this game, those being the following:
 
