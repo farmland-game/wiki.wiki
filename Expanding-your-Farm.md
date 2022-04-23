@@ -1,3 +1,5 @@
+![farmland_twit_ban](https://user-images.githubusercontent.com/59352730/164933952-0f6e2644-c370-4976-88bc-0371e05b26cc.jpg)
+
 There are quite a few ways to expand your farm, and how each and every player tackles this is up to them, but there are certainly some pointers that may be useful to all players, especially new ones.
 
 The most obvious one, and the one you should be doing often if you plan to play [Farmland](home) long-term is to accrue [LAND](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN) over time, be it by [purchasing LAND from the markets](https://app.sushi.com/swap/swap?inputCurrency=ETH&outputCurrency=0x3CD1833Ce959E087D0eF0Cb45ed06BffE60F23Ba), using the [pools](https://github.com/farmland-game/wiki/wiki/Farmland-Pools) to stake your [Farmland](home)-related tokens and resources or by find other manner to accumulate [LAND](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN) over time, allocating it after harvesting the growing [CORN](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN).
