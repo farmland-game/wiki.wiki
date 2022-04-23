@@ -1,3 +1,5 @@
+![farmland_twit_ban](https://user-images.githubusercontent.com/59352730/164933952-0f6e2644-c370-4976-88bc-0371e05b26cc.jpg)
+
 [Farmland](home) is an ever evolving game, and as such there are many expansions in the works and others being planned.
 
 We divide expansions in two categories, new features be they minor or major and fully fledged expansions.
