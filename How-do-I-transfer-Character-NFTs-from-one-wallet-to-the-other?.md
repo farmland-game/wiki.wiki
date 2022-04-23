@@ -1,4 +1,4 @@
-There are safe and easy manners to transfer your [Character NFTs](https://github.com/farmland-game/wiki/wiki/Character-NFTs-and-Farmland-Professions) from one farm to another, or just from one [Arbitrum](https://offchainlabs.com/) [Ethereum](https://ethereum.org/) address to another since you don't need an allocated farm for many [Farmland](home) related activities.
+There are safe and easy manners to transfer your [Character NFTs](https://github.com/farmland-game/wiki/wiki/Character-NFTs-and-Farmland-Professions) from one farm to another; or just from one [Arbitrum](https://offchainlabs.com/) [Ethereum](https://ethereum.org/) address to another since you don't need an allocated farm for many [Farmland](home) related activities.
 
 The easiest way to make a [Farmland](home) [character NFT transfer](https://github.com/farmland-game/wiki/wiki/Character-NFTs-and-Farmland-Professions) is to follow the steps listed below:
 
