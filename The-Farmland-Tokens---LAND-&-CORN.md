@@ -1,3 +1,5 @@
+![farmland_twit_ban](https://user-images.githubusercontent.com/59352730/164933952-0f6e2644-c370-4976-88bc-0371e05b26cc.jpg)
+
 [Farmland](home) revolves around two main tokens, LAND and CORN, those are used for most activities in the game, CORN especially has several applications in many [features and expansions](https://github.com/farmland-game/wiki/wiki/Farmland-Expansions) of [Farmland](home), being considered the main spendable token.
 Any user can enjoy many features of Farmland with our without allocated LAND, some features only use CORN others only require [NFTs](https://github.com/farmland-game/wiki/wiki/Character-NFTs-and-Farmland-Professions) and so on, but only LAND can generate new CORN.
 
