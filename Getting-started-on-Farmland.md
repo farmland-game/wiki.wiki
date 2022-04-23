@@ -1,4 +1,4 @@
-![farmland_twit_ban](https://user-images.githubusercontent.com/59352730/157912072-9bfa8d0a-6384-485c-a459-e4eb402c7d65.jpg)
+![farmland_twit_ban](https://user-images.githubusercontent.com/59352730/164933952-0f6e2644-c370-4976-88bc-0371e05b26cc.jpg)
 
 We are glad to hear that you enjoyed the idea of our game, find yourself a bar stool and sit down, there are some things you will want to know.
 
