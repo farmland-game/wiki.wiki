@@ -1,3 +1,5 @@
+![farmland_twit_ban](https://user-images.githubusercontent.com/59352730/164933952-0f6e2644-c370-4976-88bc-0371e05b26cc.jpg)
+
 [Farmland](home) is composed of many parts that work all at the same time, some players may choose to just allocate [LAND](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN) and forgot about composting, others may focus heavily on composting and adding [NFTs](), still others will just play the markets and ride the waves of fluctuations on the [CORN](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN) liquidity pools, all of them are integral to the game, but some may be more profitable than others, and before our players can start to plan out their preferred route they should first understand the maturity of crops, the boosts that can be provided and the mechanic of composting [CORN](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN) into fertilizer.
 
 _**Maturity**_
