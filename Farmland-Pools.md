@@ -1,3 +1,5 @@
+![farmland_twit_ban](https://user-images.githubusercontent.com/59352730/164933952-0f6e2644-c370-4976-88bc-0371e05b26cc.jpg)
+
 The [pools page](https://farmland-game.github.io/pools) is where you can stake your liquidity tokens to earn both ETH and [LAND](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN) rewards if you choose to add liquidity to any of the pools.
 
 The liquidity pools that you can provide liquidity for and stake your LP tokens are as follows:
