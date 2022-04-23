@@ -1,3 +1,5 @@
+![farmland_twit_ban](https://user-images.githubusercontent.com/59352730/164933952-0f6e2644-c370-4976-88bc-0371e05b26cc.jpg)
+
 In this section of the [Farmland Wiki](home) you will find the production limits for many different farm land allocation ranges, [maturity](https://github.com/farmland-game/wiki/wiki/Farm-Maturity-and-Boosts) rates, [farmer character NFT](https://github.com/farmland-game/wiki/wiki/Character-NFTs-and-Farmland-Professions) and [composting boosts](https://github.com/farmland-game/wiki/wiki/Farm-Maturity-and-Boosts).
 
 In the first vertical column you will find the total allocated land and the periods of one day, one week, one month and a full year.
