@@ -1,3 +1,5 @@
+![farmland_twit_ban](https://user-images.githubusercontent.com/59352730/164933952-0f6e2644-c370-4976-88bc-0371e05b26cc.jpg)
+
 Character [NFTs](https://www.investopedia.com/non-fungible-tokens-nft-5115211) are one of the pivotal points of the [Farmland Game](home), they are [ERC-721 tokens](https://ethereum.org/en/developers/docs/standards/tokens/erc-721/) that can be used for many production-boosting and questing professions both in and out of the [Farmland](home) ecosystem.
 
 [Farmland](home) NFTs have a few unique characteristics especially when compared to other [Arbitrum](https://portal.arbitrum.one/) [NFTs](https://www.investopedia.com/non-fungible-tokens-nft-5115211), a few of those being:
