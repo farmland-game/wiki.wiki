@@ -10,7 +10,7 @@
 * [_**Getting started**_](https://github.com/farmland-game/wiki/wiki/Getting-started-on-Farmland)
   * [First Steps](https://github.com/farmland-game/wiki/wiki/Farmland--Game-&-The-First-Steps)
   * [Expanding](https://github.com/farmland-game/wiki/wiki/Expanding-your-Farm)
-
+  * [Important Links](https://github.com/farmland-game/wiki/wiki/Important-Links)
 
 * [_**Guides**_](https://github.com/farmland-game/wiki/wiki/Farmland-Guides)
   * [#1 Farmland Basic Guide](https://medium.com/@mitchconnermeow/farmland-guide-9c7d95889653)
