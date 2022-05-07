@@ -1,6 +1,8 @@
 ![farmland_twit_ban](https://user-images.githubusercontent.com/59352730/164933952-0f6e2644-c370-4976-88bc-0371e05b26cc.jpg)
 
 This designation will hold the majority of farmers, any farm at or below 15k (15,000) [LAND](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN) will be considered a micro farmer, those will mostly rely on the [CORN](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN) composting boost.
-These farmers will more than likely not focus on [NFTs]() of any kind since their bonuses will derive mostly from CORN composting, this type of farm will have the easiest time achieving the full 10x CORN composting bonus.
+These farmers will more than likely not focus on [NFTs](https://github.com/farmland-game/wiki/wiki/Character-NFTs-and-Farmland-Professions) of any kind since their bonuses will derive mostly from CORN composting, this type of farm will have the easiest time achieving the full 10x CORN composting bonus.
 
 Main Viable Strategy: Increase the [CORN](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN) composting bonuses as soon as possible to get to or as close to 10x as they can. Employment of [Character NFTs]() is not advisable for this size of farm (especially if the user is well below 15,000 [LAND](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN)).
+
+Secondary Strategy: Employ [Character NFTs as farmers](https://github.com/farmland-game/wiki/wiki/Character-NFTs-and-Farmland-Professions) to get a 10% [CORN composting boost](https://github.com/farmland-game/wiki/wiki/Farm-Maturity-and-Boosts), this is by far the easiest size of farm to get to the maximum 100x [farm boost limit](https://github.com/farmland-game/wiki/wiki/Farm-Production-Limits).
