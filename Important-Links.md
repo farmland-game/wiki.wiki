@@ -16,17 +16,7 @@ All [Farmland](home) related links in this page are clickable, we advise you to 
 **Farmland Social Media Links**
 
 
-[Discord](https://discord.gg/69UqdgTKHQ)
-
-[Twitter](https://twitter.com/FarmlandGame)
-
-[Medium](https://farmland-game.medium.com/)
-
-[Facebook](https://www.facebook.com/gaming/farmlandgame.eth)
-
-[Reddit](https://www.reddit.com/r/FarmlandGame/)
-
-[Telegram](t.me/farmlandgame)
+[Discord](https://discord.gg/69UqdgTKHQ) - [Twitter](https://twitter.com/FarmlandGame) - [Medium](https://farmland-game.medium.com/) - [Facebook](https://www.facebook.com/gaming/farmlandgame.eth) - [Reddit](https://www.reddit.com/r/FarmlandGame/) - [Telegram](t.me/farmlandgame)
 
 
 **[Farmland Roadmap](https://farmland-game.medium.com/farmland-roadmap-4995869ac2de)**
