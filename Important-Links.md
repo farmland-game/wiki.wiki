@@ -35,7 +35,7 @@ Official LAND Smart Contract Address on Arbitrum - 0x3CD1833Ce959E087D0eF0Cb45ed
 
 [LAND on Arbiscan](https://arbiscan.io/token/0x3CD1833Ce959E087D0eF0Cb45ed06BffE60F23Ba)
 
-[Buy LAND on Sushiswap](https://app.sushi.com/swap/swap?inputCurrency=ETH&outputCurrency=0x3CD1833Ce959E087D0eF0Cb45ed06BffE60F23Ba) - [Add LAND Liquidity on Sushiswap](https://app.sushi.com/add/0x3CD1833Ce959E087D0eF0Cb45ed06BffE60F23Ba) - [LAND Trading Chart])(https://www.defined.fi/arb/0x629aa19df31882fac22d7f845ee8053c137a1741?cache=3a98d) - [LAND Sushiswap Analytics](https://analytics-arbitrum.sushi.com/pairs/0x629aa19df31882fac22d7f845ee8053c137a1741)
+[Buy LAND on Sushiswap](https://app.sushi.com/swap/swap?inputCurrency=ETH&outputCurrency=0x3CD1833Ce959E087D0eF0Cb45ed06BffE60F23Ba) - [Add LAND Liquidity on Sushiswap](https://app.sushi.com/add/0x3CD1833Ce959E087D0eF0Cb45ed06BffE60F23Ba) - [LAND Trading Chart(https://www.defined.fi/arb/0x629aa19df31882fac22d7f845ee8053c137a1741?cache=3a98d) - [LAND Sushiswap Analytics](https://analytics-arbitrum.sushi.com/pairs/0x629aa19df31882fac22d7f845ee8053c137a1741)
 
 
 **3rd Party Bridges**
