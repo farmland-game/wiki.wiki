@@ -33,6 +33,9 @@ All [Farmland](home) related links in this page are clickable, we advise you to 
 
 Official LAND Smart Contract Address on Arbitrum - 0x3CD1833Ce959E087D0eF0Cb45ed06BffE60F23Ba
 
+_Any other [LAND](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN) contracts are fakes, this is the only one supported by the [Farmland](home) team_. _Always check the contract address_.
+
+
 [LAND on Arbiscan](https://arbiscan.io/token/0x3CD1833Ce959E087D0eF0Cb45ed06BffE60F23Ba)
 
 [Buy LAND on Sushiswap](https://app.sushi.com/swap/swap?inputCurrency=ETH&outputCurrency=0x3CD1833Ce959E087D0eF0Cb45ed06BffE60F23Ba) - [Add LAND Liquidity on Sushiswap](https://app.sushi.com/add/0x3CD1833Ce959E087D0eF0Cb45ed06BffE60F23Ba) - [LAND Trading Chart](https://www.defined.fi/arb/0x629aa19df31882fac22d7f845ee8053c137a1741?cache=3a98d) - [LAND Sushiswap Analytics](https://analytics-arbitrum.sushi.com/pairs/0x629aa19df31882fac22d7f845ee8053c137a1741)
@@ -49,6 +52,8 @@ Official LAND Smart Contract Address on Arbitrum - 0x3CD1833Ce959E087D0eF0Cb45ed
 [CORN Farming Medium Article](https://t.co/PZRQ5wuZ2d)
 
 Smart Contract Address - 0xFcc0351f3a1ff72409Df66a7589c1F9efBf53386
+
+_Any other [CORN](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens---LAND-&-CORN) contracts are fakes, this is the only one supported by the [Farmland](home) team_. _Always check the contract address_.
 
 [CORN on Arbiscan](https://arbiscan.io/token/0xFcc0351f3a1ff72409Df66a7589c1F9efBf53386) - [Buy CORN on Sushiswap](https://app.sushi.com/swap/swap?inputCurrency=ETH&outputCurrency=0xFcc0351f3a1ff72409Df66a7589c1F9efBf53386) - [Add CORN Liquidity on Sushiswap](https://app.sushi.com/add/ETH/0xFcc0351f3a1ff72409Df66a7589c1F9efBf53386) - [CORN Trading Chart](https://www.defined.fi/arb/0x968f56dcbb7d870ddfbc7ea053ce27ea50d1c0f0?cache=4e6cd)
 
