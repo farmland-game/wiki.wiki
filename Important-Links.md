@@ -57,9 +57,11 @@ _Any other [CORN](https://github.com/farmland-game/wiki/wiki/The-Farmland-Tokens
 
 [CORN on Arbiscan](https://arbiscan.io/token/0xFcc0351f3a1ff72409Df66a7589c1F9efBf53386) - [Buy CORN on Sushiswap](https://app.sushi.com/swap/swap?inputCurrency=ETH&outputCurrency=0xFcc0351f3a1ff72409Df66a7589c1F9efBf53386) - [Add CORN Liquidity on Sushiswap](https://app.sushi.com/add/ETH/0xFcc0351f3a1ff72409Df66a7589c1F9efBf53386) - [CORN Trading Chart](https://www.defined.fi/arb/0x968f56dcbb7d870ddfbc7ea053ce27ea50d1c0f0?cache=4e6cd)
 
-**FARMLAND CHARACTER NFTs**
+**Farmland [Character NFTs](https://github.com/farmland-game/wiki/wiki/Character-NFTs-and-Farmland-Professions)**
 
 Smart Contract Address - 0xe16321aae3a6333033d96fa02785813ea2412334
+
+_Any other [Character NFT](https://github.com/farmland-game/wiki/wiki/Character-NFTs-and-Farmland-Professions) contracts are fakes, this is the only one supported by the [Farmland](home) team_. _Always check the contract address_.
 
 [Mint a Farmland NFT Character](https://farmland-game.github.io/collectibles) - [About Farmland Characters](https://t.co/lYDGLrek1R) - [Farmland Characters Contract on Arbiscan](https://arbiscan.io/token/0xe16321aae3a6333033d96fa02785813ea2412334)
 
@@ -71,7 +73,7 @@ _Secondary Marketplaces_
 
 [Swap LAND for CORN on Sushiswap](https://app.sushi.com/swap?&outputCurrency=0xFcc0351f3a1ff72409Df66a7589c1F9efBf53386&inputCurrency=0x3CD1833Ce959E087D0eF0Cb45ed06BffE60F23Ba)
 
-USEFUL STATS & METRIC FROM THE COMMUNITY
+**Useful Statistics & Metrics – Community-led**
 
 [Corn Yield Calculator](https://farmlandtools.herokuapp.com/calculator) - [Character NFT Leaderboard](https://farmlandtools.herokuapp.com/nft-leaderboard) - [Moonshine Saloon Leaderboard](https://farmlandtools.herokuapp.com/saloon-leaderboard) - [Detailed Farmland Analytics](https://datamine-crypto.github.io/datamine-pro-portal/#/dashboard?tokenContext=FARMLAND)
 
@@ -83,6 +85,7 @@ _L1 is no longer maintained by the Farmland Core Development Team, we ask all ou
 
 **LAND Token** 
 _Ethereum L1 Mainnet (no longer used)_
+_We **highly** advise all our users to move their L1 [Farmland](home) related tokens to [Arbitrum L2](https://portal.arbitrum.one/)_.
 
 Smart Contract Address - 0x3258cd8134b6b28e814772dD91D5EcceEa512818
 
@@ -93,6 +96,8 @@ Smart Contract Address - 0x3258cd8134b6b28e814772dD91D5EcceEa512818
 
 
 _Ethereum L1 Mainnet (no longer used)_
+_We **highly** advise all our users to move their L1 [Farmland](home) related tokens to [Arbitrum L2](https://portal.arbitrum.one/)_.
+
 
 Smart Contract Address - 0x3CD1833Ce959E087D0eF0Cb45ed06BffE60F23Ba
 
