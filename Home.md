@@ -16,7 +16,7 @@ We would like to invite you all to join our [discord](https://discord.gg/69UqdgT
 The Farmland team hopes you enjoy the game we have been developing for the past few years.
 There are many more [expansions](https://github.com/farmland-game/wiki/wiki/Farmland-Expansions) to come, have fun and we will see you on the farmer markets!
 
-_You can find all our social media links and contract addresses on the [Important Links](https://github.com/farmland-game/wiki/wiki/Important-Links) page of this wiki, always check to see if the token you are interact with is the one supported by the [Farmland](home) development team.
+_You can find all our social media links and contract addresses on the [Important Links](https://github.com/farmland-game/wiki/wiki/Important-Links) page of this wiki, always check to see if the token you are interact with is the one supported by the [Farmland](home) development team_.
 
 Welcome to [Farmland](https://farmland-game.github.io/)!
 
