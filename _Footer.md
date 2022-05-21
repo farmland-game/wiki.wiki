@@ -1,1 +1,1 @@
-Farmland - The play to earn farming game
+Farmland - The Play to Own farming game
