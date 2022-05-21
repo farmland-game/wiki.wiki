@@ -36,7 +36,7 @@
 
 * _**Frequently Asked Questions**_
   * [Where can I speak to the team?](https://github.com/farmland-game/wiki/wiki/Join-our-discord!)
-  * [Can I earn crypto by playing?](https://github.com/farmland-game/wiki/wiki/Farmland-&-Making-Money)
+  * [Can I earn crypto by playing?](https://github.com/farmland-game/wiki/wiki/Farmland-&-Earning-Crypto)
   * [Why aren't you on Ethereum L1?](https://github.com/farmland-game/wiki/wiki/Ethereum-Layer-1-and-Farmland)
   * [Where can I get NFTs?](https://github.com/farmland-game/wiki/wiki/Where-can-I-get-NFTs%3F)
   * [How do I transfer Character NFTs between wallets?](https://github.com/farmland-game/wiki/wiki/How-do-I-transfer-Character-NFTs-from-one-wallet-to-the-other%3F)
