@@ -1,6 +1,6 @@
 ![farmland_twit_ban](https://user-images.githubusercontent.com/59352730/164933952-0f6e2644-c370-4976-88bc-0371e05b26cc.jpg)
 
-The first thing we'd like to mention is to not forget that [Farmland](home) is first and foremost a game, it should be treated as such; That being said there are a few differences between [Farmland](home) and other cryptocurrency-based games, and mostly, there are differences between our game and regular centralized games.
+The first thing we'd like to mention is to not forget that [Farmland](home) is first and foremost a game, it should be treated as such; That being said there are a few differences between [Farmland](home) and other cryptocurrency-based games, and mostly, there are differences between [Farmland](home) and regular centralized games.
 
 **The simple answer is Yes; you can earn crypto by playing [Farmland](home)**!
 
@@ -14,8 +14,8 @@ With all that said the main difference between [Farmland](home) and a centralize
 
 By owning [Farmland](home) game tokens or other [NFTs](https://github.com/farmland-game/wiki/wiki/Character-NFTs-and-Farmland-Professions) you own a part of the project, making you not only a player but an interested party. If you spend time building your farm, your characters and their equipment you are in possession of extremely limited goods and those can be passed on to other people if you wish to do so.
 
-The is the definition of play to own, you can spend your time and/or funds by building something that is within our ecosystem and may be used however you wish to use it.
+The is the definition of play to own, you can spend your time and/or funds by building something that is within the [Farmland](home) ecosystem and may be used however you wish to use it.
 
-If you intend to play the game for a profit, we highly advise you to read the Strategies section of this wiki to your right, also make sure to join our [discord](https://discord.gg/69UqdgTKHQ) and ask for help and ideas on how to develop your own.
+If you intend to play the game for a profit, we highly advise you to read the Strategies section of this wiki to your right, also make sure to join [Farmland](home)'s [discord](https://discord.gg/69UqdgTKHQ) and ask for help and ideas on how to develop your own.
 
 We wish you the best of luck and don't forget to have fun farming!
